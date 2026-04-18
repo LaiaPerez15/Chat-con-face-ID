@@ -1,0 +1,8 @@
+cat <<EOF > requirements.txt
+fastapi
+uvicorn
+python-multipart
+deepface
+tf-keras
+opencv-python-headless
+EOF

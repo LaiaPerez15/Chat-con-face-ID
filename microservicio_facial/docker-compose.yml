@@ -1,0 +1,10 @@
+cat <<EOF > docker-compose.yml
+services:
+  facial_service:
+    build: .
+    container_name: facial_service_m4
+    ports:
+      - "8181:8181"
+    volumes:
+      - .:/app
+EOF
